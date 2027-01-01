@@ -5,7 +5,8 @@
 ## Notes-esMX: Puntos EPGP para tu guild: noches de raid, botín, invitaciones e historial.
 ## Category: Dungeons & Raids
 ## Author: Spike
-## Version: 0.29.0
+## Version: 0.29.1
+## X-Curse-Project-ID: 1660242
 ## IconTexture: Interface\Icons\INV_Misc_Coin_02
 ## SavedVariables: ImperialRaidersEPGPDB
 ## AddonCompartmentFunc: ImperialRaidersEPGP_OnAddonCompartmentClick
@@ -31,6 +32,5 @@ TabsRaid.lua
 TabsGuild.lua
 Popups.lua
 First.lua
-Picks.lua
 Shop.lua
 Demo.lua

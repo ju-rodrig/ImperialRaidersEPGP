@@ -160,11 +160,13 @@ do
         do -- recomendado por especialización, y cuántos tengo en cada ícono
             local function at(id) for _, o in ipairs(lyn.objects) do if o.id == id and o.art and o:IsVisible() then return o end end end
             eq(tonumber(at(241308).have.text), 25, "cuántas tengo"); eq(tonumber(at(241324).have.text), 1, "un frasco"); eq(tonumber(at(241326).have.text), 0, "ninguno de ese")
+            if lyn.ns.PICKS_TEXT then -- la versión pública no trae recomendaciones
             ok(at(241324).gold.shown and at(241322).gold.shown and not at(241326).gold.shown, "frascos de sombra"); ok(at(243981) and at(243963) and at(243977) and at(240133) and at(244009) and at(243957) and at(243973) and at(244031), "encantamientos de sombra"); eq(at(244029), nil, "no los de otra")
             lyn.spec, lyn.specName = 264, "Restauración"; lyn.bags = bag({ 241325, 3 }, { 241324, 1 }, { 241309, 4 }); lyn.fire("PLAYER_SPECIALIZATION_CHANGED", "player"); G.Run(1)
             ok(at(243971) and at(243987) and not at(243973), "cambia con la especialización"); eq(tonumber(at(241324).have.text), 4, "suma calidades"); eq(tonumber(at(241308).have.text), 4, "y la otra calidad sola"); ok(lyn.shows("Restauración"), "dice para cuál")
             lyn.spec = 9999; lyn.fire("PLAYER_SPECIALIZATION_CHANGED", "player"); G.Run(1); ok(not at(243971) and not lyn.shows("Marco dorado"), "sin guía, sin marcas"); lyn.spec, lyn.specName = nil, nil
-            local specs = 0; for id, one in pairs(lyn.ns.PICKS) do specs = specs + 1; ok(one.chest and one.ring and one.flask and one.head, "guía completa " .. id) end; eq(specs, 40, "las 40")
+            else ok(not at(241324).gold.shown and not lyn.shows("Marco dorado"), "sin recomendaciones, sin marcas") end
+            local specs = 0; for id, one in pairs(lyn.ns.PICKS) do specs = specs + 1; ok(one.chest and one.ring and one.flask and one.head, "guía completa " .. id) end; eq(specs, lyn.ns.PICKS_TEXT and 40 or 0, "las 40; ninguna en la versión pública")
         end
         do -- la cantidad que falta queda escrita al abrir el objeto
             lyn.bags = bag({ 241324, 1 }, { 241308, 5 }, { 271884, 20 }); lyn.fire("BAG_UPDATE_DELAYED")

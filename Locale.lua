@@ -91,7 +91,6 @@ local ES = {
     ["Write /epgp shop to see the shopping list, or press its button in the auction house."] = "Escribe /epgp shop para ver la lista de compras, o pulsa su botón en la casa de subastas.",
     ["Raid list: %d missing"] = "Lista de raid: faltan %d", ["Raid list: ready"] = "Lista de raid: todo listo",
     ["The number is how many you have. Click to search. Open an item and the amount you are missing is filled in."] = "El número es cuántos tienes. Un clic lo busca. Al abrir un objeto, la cantidad que te falta queda escrita.",
-    ["Gold frame: recommended for %s by Method (%s)."] = "Marco dorado: recomendado para %s por Method (%s).",
     ["Enchants"] = "Encantamientos",
     ["Ring"] = "Anillo",
     ["You are wearing"] = "Llevas puesto", ["Nothing in that slot"] = "Nada en ese lugar", ["This item does not say its slot"] = "Este objeto no dice su ranura", ["Choose an answer"] = "Elige una respuesta", ["Confirm: %s"] = "Confirmar: %s", ["Sent: %s"] = "Enviado: %s",

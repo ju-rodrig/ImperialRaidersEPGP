@@ -1,7 +1,8 @@
 -- Imperial Raiders EPGP – Shop.lua
--- Un botón en la casa de subastas abre la lista de lo que se lleva a la raid: cuánto tienes, el mínimo, lo que falta y, con marco dorado, lo que recomienda la guía de Method para tu especialización (Picks.lua). Un clic lo busca; comprar lo hace siempre el jugador.
+-- Un botón en la casa de subastas abre la lista de lo que se lleva a la raid: cuánto tienes, el mínimo, lo que falta y, si está Picks.lua, con marco dorado lo recomendado para tu especialización. Un clic lo busca; comprar lo hace siempre el jugador.
 local _, ns = ...
 local W, L = ns.W, ns.L
+ns.PICKS = ns.PICKS or {} -- la versión pública no trae Picks.lua
 
 -- Un objeto por tipo: la búsqueda va por nombre y trae todas sus calidades.
 local GOODS = {
@@ -210,7 +211,7 @@ local function draw()
     for i = n + 1, #frame.icons do
         frame.icons[i]:Hide()
     end
-    frame.guide:SetText(spec and L("Gold frame: recommended for %s by Method (%s).", spec, ns.PICKS_PATCH) or "")
+    frame.guide:SetText(spec and L(ns.PICKS_TEXT, spec, ns.PICKS_PATCH) or "")
     frame.note:SetText(ns.demo and L("Example, not your real list. Searching works, and buying spends real gold.") or (missing == 0 and L("You have everything for the raid.") .. " " or "") .. L("The number is how many you have. Click to search. Open an item and the amount you are missing is filled in."))
 end
 

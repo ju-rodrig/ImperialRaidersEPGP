@@ -41,7 +41,6 @@ Put this folder in `World of Warcraft/_retail_/Interface/AddOns/` with the name 
 
 ## Credits
 
-- Recommended enchants and consumables are based on the [Method](https://www.method.gg/guides) class guides.
 - Font: Fira Sans Condensed, SIL Open Font License (`media/OFL.txt`).
 - The addon's own icons and textures were drawn for it.
 
@@ -49,4 +48,4 @@ Put this folder in `World of Warcraft/_retail_/Interface/AddOns/` with the name 
 
 [MIT](LICENSE). The font keeps its own license (SIL Open Font License, `media/OFL.txt`).
 
-World of Warcraft is a trademark of Blizzard Entertainment. This addon is not affiliated with or endorsed by Blizzard or Method.
+World of Warcraft is a trademark of Blizzard Entertainment. This addon is not affiliated with or endorsed by Blizzard.
