@@ -1,0 +1,36 @@
+## Interface: 120107
+## Title: Imperial Raiders EPGP
+## Notes: EPGP loot points for your guild: raid nights, loot, invites and history.
+## Notes-esES: Puntos EPGP para tu guild: noches de raid, botín, invitaciones e historial.
+## Notes-esMX: Puntos EPGP para tu guild: noches de raid, botín, invitaciones e historial.
+## Category: Dungeons & Raids
+## Author: Spike
+## Version: 0.29.0
+## IconTexture: Interface\Icons\INV_Misc_Coin_02
+## SavedVariables: ImperialRaidersEPGPDB
+## AddonCompartmentFunc: ImperialRaidersEPGP_OnAddonCompartmentClick
+
+Core.lua
+Locale.lua
+Ledger.lua
+Roster.lua
+Sync.lua
+Loot.lua
+Roll.lua
+Choice.lua
+Guide.lua
+Chat.lua
+Raid.lua
+Groups.lua
+Enchants.lua
+Ready.lua
+Export.lua
+Widgets.lua
+Window.lua
+TabsRaid.lua
+TabsGuild.lua
+Popups.lua
+First.lua
+Picks.lua
+Shop.lua
+Demo.lua
