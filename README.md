@@ -45,4 +45,8 @@ Put this folder in `World of Warcraft/_retail_/Interface/AddOns/` with the name 
 - Font: Fira Sans Condensed, SIL Open Font License (`media/OFL.txt`).
 - The addon's own icons and textures were drawn for it.
 
+## License
+
+[MIT](LICENSE). The font keeps its own license (SIL Open Font License, `media/OFL.txt`).
+
 World of Warcraft is a trademark of Blizzard Entertainment. This addon is not affiliated with or endorsed by Blizzard or Method.
